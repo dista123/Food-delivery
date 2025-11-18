@@ -1,0 +1,39 @@
+/* =========================
+   Google Fonts
+========================= */
+@import url("https://fonts.googleapis.com/css2?family=RocknRoll+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Istok+Web&display=swap");
+
+/* =========================
+   Reset Default Style
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Base Style
+========================= */
+body {
+  background: #ffffff; /* Light Mode default */
+  color: #333333;
+  font-family: "Istok Web", sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "RocknRoll One", sans-serif !important;
+  color: #212245;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

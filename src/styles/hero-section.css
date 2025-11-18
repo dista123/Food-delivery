@@ -1,0 +1,381 @@
+/* ===== Hero Section ===== */
+.hero {
+  padding: 80px 0;
+  background: #ffffff; /* putih polos */
+}
+
+.hero__content {
+  padding-top: 50px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.hero__title {
+  font-size: 2.8rem;
+  line-height: 55px;
+  font-weight: 700;
+  color: #212245;
+}
+
+.hero__title span {
+  color: #df2020; /* merah untuk highlight */
+  font-weight: 800;
+}
+
+.hero__content p {
+  font-size: 1rem;
+  line-height: 30px;
+  color: #555;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+
+.hero__btns {
+  display: flex;
+  gap: 1rem;
+  margin-top: 20px;
+}
+
+.order__btn,
+.learn__btn {
+  border: none;
+  outline: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.order__btn {
+  background: #df2020;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(223, 32, 32, 0.3);
+}
+
+.order__btn:hover {
+  background: #b81a1a;
+  box-shadow: 0 6px 12px rgba(223, 32, 32, 0.4);
+}
+
+.learn__btn {
+  background: #fff;
+  color: #212245;
+  border: 1px solid #ddd;
+}
+
+.learn__btn:hover {
+  background: #f4f4f4;
+  color: #df2020;
+  border-color: #df2020;
+}
+
+.hero__img {
+  margin: 20px;
+  text-align: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Fade in animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== What We Serve Section ===== */
+.services {
+  padding: 60px 0;
+}
+
+.section__subtitle {
+  font-size: 1rem;
+  color: #df2020;
+  font-weight: 600;
+}
+
+.section__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212245;
+  margin: 15px 0;
+}
+
+.section__title span {
+  color: #df2020;
+}
+
+.section__desc {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* Service section */
+.service__item {
+  background: #fff;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  padding: 25px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.service__item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.service__img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.service__item h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #212245;
+}
+
+.service__item p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5rem;
+}
+
+/* ===== Popular Foods Section ===== */
+.popular__foods {
+  margin-top: 60px;
+}
+
+.popular__foods .section__title {
+  font-size: 1.6rem; /* sedikit lebih kecil */
+}
+
+/* Filter */
+.food__filter {
+  background: #ff4d4f;
+  border-radius: 5px;
+  padding: 8px 15px;
+}
+
+.filter-btn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 0.9rem;
+  padding: 4px 10px;
+}
+
+.filter-btn.active {
+  background: #fff;
+  color: #ff4d4f;
+  border-radius: 4px;
+  padding: 5px 12px;
+}
+
+/* Grid Produk */
+.products__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 item per baris di layar besar */
+  gap: 20px;
+}
+
+.product__item {
+  transform: scale(0.9); /* perkecil sedikit */
+  transition: 0.3s;
+}
+
+.product__item:hover {
+  transform: scale(0.95); /* animasi hover */
+}
+
+.product__item img {
+  max-width: 85%;
+  margin: 0 auto;
+  display: block;
+}
+
+/* ===== Testimonial Section ===== */
+.testimonial {
+  padding: 60px 0;
+}
+
+.testimonial__img {
+  text-align: center;
+}
+
+.testimonial__img img {
+  max-width: 100%;
+  animation: float 3s ease-in-out infinite;
+}
+
+.testimonial__content {
+  padding-left: 30px;
+}
+
+.testimonial__content .section__subtitle {
+  color: #df2020;
+  font-weight: 600;
+}
+
+.testimonial__content .section__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212245;
+  margin: 15px 0;
+}
+
+.testimonial__content .section__desc {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.testimonial__item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.05);
+  padding: 20px;
+}
+
+.testimonial__item p {
+  font-style: italic;
+  color: #555;
+}
+
+.testimonial__item img {
+  border: 2px solid #ff4c4c;
+}
+
+/* ===== Responsive ===== */
+@media only screen and (max-width: 1200px) {
+  .products__grid {
+    grid-template-columns: repeat(4, 1fr); /* laptop */
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .products__grid {
+    grid-template-columns: repeat(3, 1fr); /* tablet */
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .hero__title {
+    font-size: 1.8rem;
+    line-height: 40px;
+  }
+
+  .hero__content h5 {
+    font-size: 1rem;
+  }
+
+  .hero__content p {
+    font-size: 0.85rem;
+    line-height: 25px;
+  }
+
+  .hero__btns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .order__btn,
+  .learn__btn {
+    width: 80%;
+    text-align: center;
+  }
+
+  .products__grid {
+    grid-template-columns: repeat(2, 1fr); /* HP */
+  }
+
+  .filter-btn {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+
+  .testimonial {
+  padding: 60px 0;
+}
+
+.testimonial__content .section__subtitle {
+  color: #df2020;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.testimonial__content .section__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212245;
+}
+
+.testimonial__content .section__title span {
+  color: #df2020;
+}
+
+.testimonial__content .section__desc {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.testimonial__item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.05);
+  padding: 20px;
+}
+
+.testimonial__item p {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.testimonial__item img {
+  border: 2px solid #ff4c4c;
+}
+
+}
+
+@media only screen and (max-width: 576px) {
+  .hero__content {
+    text-align: center;
+  }
+
+  .hero__img {
+    margin: 0 auto;
+    width: 80%;
+  }
+
+  .service__img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .products__grid {
+    grid-template-columns: repeat(1, 1fr); /* HP kecil */
+  }
+}

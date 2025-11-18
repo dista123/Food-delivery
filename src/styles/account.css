@@ -1,0 +1,275 @@
+/*
+  =====================================
+  Global Styles & Page Structure
+  =====================================
+*/
+.account-settings-page {
+  display: block;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.account-settings-card {
+  background: white;
+  border-radius: 0;
+  box-shadow: none;
+  max-width: 100%;
+  width: 100%;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/*
+  =====================================
+  Decorative Background Elements
+  =====================================
+*/
+.account-settings-card::before,
+.account-settings-card::after {
+  content: none;
+}
+
+/*
+  =====================================
+  Content & Typography
+  =====================================
+*/
+.settings-content {
+  flex-grow: 1;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings-content h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #333;
+  border-bottom: 2px solid #df2020;
+  padding-bottom: 10px;
+}
+
+.info-section h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/*
+  =====================================
+  Profile Picture Section
+  =====================================
+*/
+.profile-picture {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.profile-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+  border: 2px solid #df2020;
+}
+
+.profile-picture-text {
+  font-size: 0.9rem;
+}
+
+.upload-link,
+.remove-link {
+  color: #df2020;
+  cursor: pointer;
+}
+
+.remove-link {
+  color: #aaa;
+  margin-top: 5px;
+}
+
+/*
+  =====================================
+  Information List
+  =====================================
+*/
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item span {
+  font-weight: 600;
+  color: #555;
+  width: 35%;
+}
+
+.info-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 65%;
+  justify-content: flex-end;
+  color: #333;
+}
+
+.info-details p {
+  flex-grow: 1;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: right;
+}
+
+.editable-input {
+  border: 1px solid #ddd;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.editable-input:focus {
+  outline: none;
+  border-color: #df2020;
+  box-shadow: 0 0 0 2px rgba(255, 127, 80, 0.2);
+}
+
+/*
+  =====================================
+  Icons & Action Buttons
+  =====================================
+*/
+.action-icon {
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+  flex-shrink: 0;
+}
+
+.edit-icon {
+  color: #888;
+}
+
+.edit-icon:hover {
+  color: #df2020;
+}
+
+.save-icon {
+  color: #4caf50;
+}
+
+.save-icon:hover {
+  color: #388e3c;
+}
+
+.cancel-icon {
+  color: #df2020;
+}
+
+.cancel-icon:hover {
+  color: #d32f2f;
+}
+
+/*
+  =====================================
+  Settings Tip Section
+  =====================================
+*/
+.settings-tip {
+  display: none;
+}
+
+/*
+  =====================================
+  Logout Button
+  =====================================
+*/
+.logout-button {
+  background-color: #df2020;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.logout-button:hover {
+  background-color: #df2020;
+}
+
+/*
+  =====================================
+  Media Queries for Responsiveness
+  =====================================
+*/
+@media (max-width: 768px) {
+  .account-settings-card {
+    padding: 20px;
+  }
+  
+  .logout-button {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .info-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .info-item span,
+  .info-details {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  
+  .info-details {
+    margin-top: 5px;
+  }
+  
+  .info-details p {
+    text-align: left;
+  }
+}

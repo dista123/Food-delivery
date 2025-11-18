@@ -1,0 +1,133 @@
+.checkout {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.checkout__title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #212245;
+  text-align: center;
+}
+
+/* ✅ Form style */
+.checkout__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form__group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.form__group input:focus {
+  border-color: #df2020;
+  outline: none;
+  box-shadow: 0 0 5px rgba(223, 32, 32, 0.3);
+}
+
+/* ✅ Checkout summary */
+.checkout__summary {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #fde4e4;
+  border-radius: 8px;
+}
+
+.checkout__summary h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: #212245;
+}
+
+.checkout__summary p {
+  font-size: 1rem;
+  margin: 0.3rem 0;
+  color: #333;
+}
+
+.checkout__summary h4 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #df2020;
+  margin-top: 0.5rem;
+}
+
+/* ✅ Button */
+.addTOCART__btn {
+  background-color: #df2020;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.addTOCART__btn:hover {
+  background-color: #b81b1b;
+}
+
+/* ✅ Thank you page */
+.checkoutMessage {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.checkoutTitleContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.checkoutIcon {
+  font-size: 2.5rem;
+  color: #4BB543;
+}
+
+.checkoutMessage h3 {
+  font-size: 1.6rem;
+  color: #212245;
+  font-weight: bold;
+}
+
+.checkoutMessage span {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ✅ Responsive */
+@media (max-width: 576px) {
+  .checkout {
+    padding: 1rem;
+  }
+
+  .checkout__title {
+    font-size: 1.4rem;
+  }
+
+  .checkout__summary h4 {
+    font-size: 1.1rem;
+  }
+
+  .checkoutMessage h3 {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,111 @@
+/* ===== All Foods Page ===== */
+
+/* --- Search Bar --- */
+.search__widget {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.search__widget input {
+  width: 100%;
+  padding: 12px 45px 12px 15px; /* kasih ruang buat icon */
+  border: 1px solid #e0e0e0;
+  border-radius: 30px;
+  outline: none;
+  font-size: 0.95rem;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.search__widget input:focus {
+  border-color: #df2020;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(223, 32, 32, 0.2);
+}
+
+.search__widget span {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #df2020;
+  font-size: 1.2rem;
+  pointer-events: none; /* 🔑 biar tidak menimpa input */
+}
+
+/* --- Sorting Dropdown --- */
+.sorting__widget select {
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  outline: none;
+  font-size: 0.9rem;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.sorting__widget select:focus {
+  border-color: #df2020;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(223, 32, 32, 0.2);
+}
+
+/* --- Product Card --- */
+.product__item {
+  border: 1px solid #f5f5f5;
+  border-radius: 12px;
+  padding: 20px 15px;
+  text-align: center;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.product__item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.product__img {
+  margin-bottom: 15px;
+}
+
+.product__img img {
+  max-width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+
+/* --- Content --- */
+.product__content h5 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  min-height: 40px; /* biar rata kalau judul beda panjang */
+  color: #333;
+}
+
+.product__price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #df2020;
+}
+
+/* --- Add To Cart Button --- */
+.addTOCart__btn {
+  background: #df2020;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.addTOCart__btn:hover {
+  background: #b71c1c;
+  box-shadow: 0 4px 10px rgba(223, 32, 32, 0.3);
+}

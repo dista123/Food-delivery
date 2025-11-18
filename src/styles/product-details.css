@@ -1,0 +1,285 @@
+.single__product-content {
+  padding-left: 50px;
+}
+
+.product__price {
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+  margin-bottom: 0;
+}
+.product__price span {
+  font-size: 2rem;
+}
+
+.extraIngredientsGrid {
+    display: grid;
+    grid-column-gap: 3rem;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    margin-top: 3rem;
+}
+
+.category {
+  font-weight: 600;
+  color: #212245;
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+  margin-top: 10px;
+}
+
+.category span {
+  padding: 5px 10px;
+  background: #fde4e4;
+  color: #212245;
+  border-radius: 5px;
+}
+
+.description__content {
+  padding: 30px 0px;
+}
+
+.description__content p {
+  line-height: 30px;
+  color: #212245b6;
+}
+
+.description {
+  color: #df2020;
+}
+
+.img__item {
+  cursor: pointer;
+}
+.related__Product-title {
+  font-size: 1.4rem;
+}
+
+@media only screen and (max-width: 830px) {
+  .product__title {
+    font-size: 1.2rem;
+  }
+  .product__price,
+  .product__price span {
+    font-size: 1rem;
+  }
+  .category,
+  .category span {
+    font-size: 0.8rem !important;
+  }
+
+  .description__content p {
+    font-size: 0.8rem;
+  }
+
+  .related__Product-title {
+    font-size: 1.2rem;
+  }
+
+  .extraIngredientsGrid {
+    grid-template-columns: repeat(2, 1fr)
+  }
+}
+
+@keyframes animation {
+  from {
+    top: 0;
+  }
+  to {
+    top: 2rem;
+  }
+}
+
+.updateCartNotifiation {
+  width: -webkit-fill-available;
+  top: 2rem;
+  height: 3rem;
+  font-size: larger;
+  font-weight: bold;
+  background-color: #4BB543;
+  border-radius: 10px;
+  position: fixed;
+  margin: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  z-index: 9999;
+  animation: 1s animation;
+}
+
+@media only screen and (max-width: 576px) {
+  .product__images {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .product__main-img {
+    margin-bottom: 20px;
+  }
+  .addTOCART__btn {
+    margin-top: 10px;
+  }
+
+  .category.mb-5 {
+    display: inline-block;
+    margin-right: 10px;
+  }
+
+  .extraIngredientsGrid {
+    grid-template-columns: repeat(1, 1fr)
+  }
+  .add-to-cart-btn {
+  border: none;
+  padding: 7px 25px;
+  background: #df2020;
+  color: #fff;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;/*==================
+    PRODUCT DETAILS PAGE
+====================*/
+
+/* Gaya dasar untuk section */
+section {
+  padding: 80px 0;
+  background-color: #f9f9f9;
+}
+
+/* Bagian gambar produk */
+.product__images {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.img__item {
+  cursor: pointer;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.img__item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product__main-img {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Detail konten produk */
+.single__product-content {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product__title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.product__price span {
+  font-size: 2rem;
+  color: #f76e1f; /* Warna oranye untuk harga */
+  font-weight: 700;
+}
+
+.category span {
+  font-weight: 600;
+  color: #555;
+}
+
+.addTOCART__btn {
+  border: none;
+  padding: 10px 25px;
+  background: #f76e1f;
+  color: #fff;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.addTOCART__btn:hover {
+  background: #e65c0e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Bagian tambahan (extra ingredients) */
+.extraIngredientsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  margin: 30px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Deskripsi dan produk terkait */
+.description {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.description__content p {
+  line-height: 1.8;
+  color: #666;
+  font-size: 1rem;
+}
+
+.related__Product-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 50px;
+  text-align: center;
+  border-bottom: 2px solid #f76e1f;
+  padding-bottom: 10px;
+}
+
+/* Notifikasi pop-up */
+.updateCartNotifiation {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #28a745;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  text-align: center;
+  animation: fadeInOut 3s forwards;
+}
+
+@keyframes fadeInOut {
+  0%, 100% { opacity: 0; }
+  10%, 90% { opacity: 1; }
+}
+  transition: all 0.3s ease-in-out;
+}
+
+.add-to-cart-btn:hover {
+  background: #b81a1a;
+  box-shadow: 0 4px 10px rgba(223, 32, 32, 0.3);
+}
+
+}
